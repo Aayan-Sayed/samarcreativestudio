@@ -1,0 +1,6 @@
+{
+  "name": "samar-creative-studio",
+  "private": true,
+  "scripts": { "build": "esbuild src/main.js --bundle --minify --outfile=js/app.js --target=es2020" },
+  "devDependencies": { "esbuild": "^0.24.0", "lenis": "^1.1.0", "three": "0.170.0" }
+}
